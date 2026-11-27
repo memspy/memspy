@@ -36,7 +36,7 @@ Backend-разработчик с упором на Linux и инфрастру�
 
 | | |
 |---|---|
-| **Languages** | Python · C++ · Bash · SQL |
+| **Languages** | Python · C++ · C# · Bash · SQL |
 | **Infrastructure** | Linux · Docker · Kubernetes · CI/CD |
 | **Engineering** | Algorithms & Data Structures · Backend development (REST API) |
 | **Enthusiast in** | Machine Learning · Cybersecurity |
