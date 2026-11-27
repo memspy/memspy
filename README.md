@@ -30,7 +30,7 @@ Backend-разработчик с упором на Linux и инфрастру�
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,cpp,csharp,bash,linux,docker,kubernetes,githubactions,postgres&perline=8" alt="Python, C++, C#, Bash, Linux, Docker, Kubernetes, CI/CD, SQL" />
+<img src="https://skillicons.dev/icons?i=py,cpp,cs,bash,linux,docker,kubernetes,githubactions,postgres&perline=8" alt="Python, C++, C#, Bash, Linux, Docker, Kubernetes, CI/CD, SQL" />
 
 </div>
 
